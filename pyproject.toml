@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rerunsafe"
+version = "0.1.0"
+description = "Find out whether a script is safe to run again after a crash."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["idempotency", "crash-testing", "automation", "testing", "cli"]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest", "requests", "httpx"]
+
+[project.scripts]
+rerunsafe = "rerunsafe.cli:main"
